@@ -65,7 +65,7 @@ export const en = {
     examTopic3: "Dictionary",
     examAction: "Open project ",
     examAria: "Open MED EXAM",
-    newsUpdated: "Updated 12 October 2026",
+    newsUpdated: "Updated 25 December 2026",
     newsEyebrow: "News feed",
     newsTitle: "What is new in health and medicine",
     newsLead:
@@ -265,7 +265,7 @@ export const en = {
     metaTitle: "Health and medicine news — BALANS",
     metaDescription:
       "BALANS news: short reviews of important updates in medicine, nutrition, and training.",
-    updated: "Updated 12 October 2026",
+    updated: "Updated 25 December 2026",
     title: "What is new in health and medicine",
     lead:
       "I briefly review studies and important updates, separating recommendations that are already usable from findings that still need confirmation.",
@@ -274,7 +274,7 @@ export const en = {
     filterNutrition: "Nutrition · 2",
     filterTraining: "Training · 2",
     issueNote:
-      "Issue of 12 October 2026: publications from late September through early October. Dates and conclusions checked against primary sources.",
+      "Issue of 25 December 2026: publications from 22–23 December and topics from the latest wave. TRI-FR is dated to the 22 December journal issue; the electronic publication appeared on 23 November. The whole-grain trial is dated to the 26 October electronic publication; an open Examine page appeared on 23 December, and the paid summary was not used. The isometric-handgrip paper is dated November 2026; an open Examine page appeared on 22–23 December. The squat paper is dated to the 21 September electronic publication; the public 23 December Iron Culture episode discussed near-maximal squat biomechanics, and paywalled MASS text was not used. Dates and conclusions checked against primary sources.",
     feedAria: "News",
     categoryMedicine: "Medicine",
     categoryNutrition: "Nutrition",
