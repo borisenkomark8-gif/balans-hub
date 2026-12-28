@@ -65,7 +65,7 @@ export const en = {
     examTopic3: "Dictionary",
     examAction: "Open project ",
     examAria: "Open MED EXAM",
-    newsUpdated: "Updated 12 October 2026",
+    newsUpdated: "Updated 28 December 2026",
     newsEyebrow: "News feed",
     newsTitle: "What is new in health and medicine",
     newsLead:
@@ -265,7 +265,7 @@ export const en = {
     metaTitle: "Health and medicine news — BALANS",
     metaDescription:
       "BALANS news: short reviews of important updates in medicine, nutrition, and training.",
-    updated: "Updated 12 October 2026",
+    updated: "Updated 28 December 2026",
     title: "What is new in health and medicine",
     lead:
       "I briefly review studies and important updates, separating recommendations that are already usable from findings that still need confirmation.",
@@ -274,7 +274,7 @@ export const en = {
     filterNutrition: "Nutrition · 2",
     filterTraining: "Training · 2",
     issueNote:
-      "Issue of 12 October 2026: publications from late September through early October. Dates and conclusions checked against primary sources.",
+      "Issue of 28 December 2026: publications from the latest wave, including topics from open Examine pages on 27–28 December. REMAP-CAP is dated by the 16 December online publication. The soymilk paper is dated by the 25 October online publication; an open Examine page appeared on 28 December, and paywalled text was not used. The blood-flow-restriction review is dated by the 5 November online publication; an open Examine page appeared on 27–28 December. The partial-range paper is dated by the 2 July online publication; the journal issue appeared on 1 December, and an open Examine page appeared around 22–23 December. The migraine paper is dated by the 5 November online publication; an open Examine page appeared on 27–28 December. The public MASS listing still opens with Fiber 101 from 12 October; the paywalled December issue was not copied. Dates and conclusions checked against primary sources.",
     feedAria: "News",
     categoryMedicine: "Medicine",
     categoryNutrition: "Nutrition",
