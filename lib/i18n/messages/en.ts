@@ -65,7 +65,7 @@ export const en = {
     examTopic3: "Dictionary",
     examAction: "Open project ",
     examAria: "Open MED EXAM",
-    newsUpdated: "Updated 12 October 2026",
+    newsUpdated: "Updated 31 December 2026",
     newsEyebrow: "News feed",
     newsTitle: "What is new in health and medicine",
     newsLead:
@@ -265,7 +265,7 @@ export const en = {
     metaTitle: "Health and medicine news — BALANS",
     metaDescription:
       "BALANS news: short reviews of important updates in medicine, nutrition, and training.",
-    updated: "Updated 12 October 2026",
+    updated: "Updated 31 December 2026",
     title: "What is new in health and medicine",
     lead:
       "I briefly review studies and important updates, separating recommendations that are already usable from findings that still need confirmation.",
@@ -274,7 +274,7 @@ export const en = {
     filterNutrition: "Nutrition · 2",
     filterTraining: "Training · 2",
     issueNote:
-      "Issue of 12 October 2026: publications from late September through early October. Dates and conclusions checked against primary sources.",
+      "Issue of 31 December 2026: publications from the latest wave, including topics from open Examine pages on 30–31 December. For combined training, the online publication date is 15 October; an open Examine page appeared around 30 December, and paid text was not used. For the CAB701 probiotic, the online publication date is 2 September; an open Examine page appeared on 30–31 December. The public MASS list still opens with Fiber 101 from 12 October; the paywalled December issue was not copied. Iron Culture episode 401 from 30 December is a conversation about goals and habits, not one citable study. Dates and conclusions checked against primary sources.",
     feedAria: "News",
     categoryMedicine: "Medicine",
     categoryNutrition: "Nutrition",
