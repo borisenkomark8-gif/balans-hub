@@ -65,7 +65,7 @@ export const en = {
     examTopic3: "Dictionary",
     examAction: "Open project ",
     examAria: "Open MED EXAM",
-    newsUpdated: "Updated 12 October 2026",
+    newsUpdated: "Updated 1 January 2027",
     newsEyebrow: "News feed",
     newsTitle: "What is new in health and medicine",
     newsLead:
@@ -265,7 +265,7 @@ export const en = {
     metaTitle: "Health and medicine news — BALANS",
     metaDescription:
       "BALANS news: short reviews of important updates in medicine, nutrition, and training.",
-    updated: "Updated 12 October 2026",
+    updated: "Updated 1 January 2027",
     title: "What is new in health and medicine",
     lead:
       "I briefly review studies and important updates, separating recommendations that are already usable from findings that still need confirmation.",
@@ -274,7 +274,7 @@ export const en = {
     filterNutrition: "Nutrition · 2",
     filterTraining: "Training · 2",
     issueNote:
-      "Issue of 12 October 2026: publications from late September through early October. Dates and conclusions checked against primary sources.",
+      "Issue of 1 January 2027: publications from late December 2026 through 1 January 2027, including topics from open Examine pages around 1 January. For fish oil and the CERT2 score, the electronic publication date is 9 September 2026; an open Examine page appeared around 1 January, and paid text was not used. For the hemodialysis probiotic, the open publication date is 9 November 2026; the journal issue is dated January–March 2027, and an open Examine page appeared around 1 January. The public MASS listing still opens with Fiber 101 from 12 October; the paywalled January issue was not copied. Iron Culture episode 401 from 30 December is a conversation about goals and habits, not one citable study. Dates and conclusions checked against primary sources.",
     feedAria: "News",
     categoryMedicine: "Medicine",
     categoryNutrition: "Nutrition",
